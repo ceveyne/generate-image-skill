@@ -19,7 +19,7 @@ This skill documents only the tools of the `generate-image` plugin. The other im
 
 ## Modes & models
 
-Before choosing `mode`/`model` in `generate_image`, read [`modes/mode-model-selection.md`](modes/mode-model-selection.md) — it routes goal → mode → model in one page. Per-model prompting guides (official vendor docs, sources cited) live under `models/`: [`flux2_9b.md`](models/flux2_9b.md), [`flux3_5b.md`](models/flux3_5b.md), [`krea_2.md`](models/krea_2.md), [`ltx2.3.md`](models/ltx2.3.md), [`minimax_h3.md`](models/minimax_h3.md), [`moss_image.md`](models/moss_image.md), [`qwen_image.md`](models/qwen_image.md), [`z_image.md`](models/z_image.md).
+Before choosing `mode`/`model` in `generate_image`, read [`modes/mode-model-selection.md`](modes/mode-model-selection.md) — it routes goal → mode → model in one page. Per-model prompting guides (official vendor docs, sources cited) live under `models/`: [`flux2_9b.md`](models/flux2_9b.md), [`flux3_5b.md`](models/flux3_5b.md), [`krea_2.md`](models/krea_2.md), [`ltx2.3.md`](models/ltx2.3.md), [`minimax_h3.md`](models/minimax_h3.md), [`minimax_h3_image.md`](models/minimax_h3_image.md), [`moss_image.md`](models/moss_image.md), [`qwen_image.md`](models/qwen_image.md), [`z_image.md`](models/z_image.md).
 
 ## Background renders and sweeps
 
